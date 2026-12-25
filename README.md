@@ -1,35 +1,153 @@
 # Dustlight
 
-**Dustlight is a free mod for Fallout 2, and for Fallout 1 through Fallout Et Tu: the
-original games with HD art and new lighting.**
+**Fallout 1 and 2 with HD art and new lighting. The same games, sharper, lit by their own fires, lamps and neon.**
+
+![Four night scenes from Fallout 2, each changing from the original to Dustlight: a campfire in Arroyo, a sign in New Reno, a burning barrel in the Den and a New Reno club](docs/media/hero.webp)
+
+**[Download the engine](https://github.com/mrdushidush/dustlight/releases)** · **[Fallout 2 art packs](https://www.nexusmods.com/fallout2/mods/193)** · **[Fallout 1 art packs](https://www.nexusmods.com/fallout/mods/38)** · [Install](#install-for-fallout-2) · [Questions](#questions) · [Report a bug](https://github.com/mrdushidush/dustlight/issues/new?template=bug_report.yml)
+
+⭐ **Like what you see? Star this repository** (the button at the top right). It's free, and it helps other Fallout players find Dustlight.
+
+## See the difference
+
+The original is on the left, Dustlight on the right. Click a picture to see it larger.
+
+| ![Arroyo at night](docs/media/compare-arroyo-night.jpg) **Arroyo, night** | ![New Reno at night](docs/media/compare-newreno-night.jpg) **New Reno, night** |
+|---|---|
+| ![A New Reno club at night](docs/media/compare-newreno-club-night.jpg) **New Reno club, night** | ![The Den at night](docs/media/compare-den-night.jpg) **The Den, night** |
+| ![Vault City by day](docs/media/compare-vaultcity-day.jpg) **Vault City, day** | ![Redding by day](docs/media/compare-redding-day.jpg) **Redding, day** |
+| ![NCR by day](docs/media/compare-ncr-day.jpg) **NCR, day** | ![Junktown's gate at night in Fallout 1](docs/media/compare-fo1-junktown-night.jpg) **Fallout 1: Junktown, night** |
+
+In the game, **Ctrl+F8** switches between the HD and the original art, and **Ctrl+F7** between the new and the original light.
+
+## What it is
+
+Dustlight is a free mod for Fallout 2, and for Fallout 1 through Fallout Et Tu.
+
+- **HD art:** floors, walls, scenery, items, every critter and animation, talking heads, the
+  interface and the fonts are drawn at 2, 3 or 4 times their original size.
+- **New light:** lamps, fires and monitors light the world in color, with soft shadows and
+  darker nights.
+- **The same game:** the rules, story and saves don't change.
+- **How the art was made:** characters and creatures are the original pixels, enlarged; the
+  rest is upscaled by an AI model (see [AI and credits](#ai-and-credits)).
+
 It is a **modified version** of Fallout 2 Community Edition (see [NOTICE.md](NOTICE.md)) and
 runs on Windows with Direct3D 11. This repository holds no game data and no HD art; to play,
 you need your own copy of Fallout 2 (and of Fallout 1 too, for Fallout 1).
 
-![New Reno at night in Fallout 2: the original on the left, Dustlight on the right](docs/media/compare-newreno-night.jpg)
+## Install for Fallout 2
 
-![Junktown's gate at night in Fallout 1: the original on the left, Dustlight on the right](docs/media/compare-fo1-junktown-night.jpg)
+You need:
 
-- **Download for Fallout 2:** the [engine](https://github.com/mrdushidush/dustlight/releases) from this
-  repository's releases (the newest at the top), and one art pack from
-  [Nexus Mods' Fallout 2 page](https://www.nexusmods.com/fallout2/mods/193).
-- **Download for Fallout 1:** first [Fallout Et Tu](https://github.com/rotators/Fo1in2/releases), the
-  Rotators team's mod that brings Fallout 1 into the Fallout 2 engine. Then the same engine
-  (0.9.4 or newer), a Fallout 2 art pack, and the Fallout 1 art pack of the same size from
-  [Nexus Mods' Fallout 1 page](https://www.nexusmods.com/fallout/mods/38). Everything goes into
-  Et Tu's `Fallout1in2` folder. Rules, story and saves are Et Tu's.
-- **Install and settings:** in the README inside the download (Fallout 1 has its own
-  section); its template, with the blanks filled at release time, is
-  [docs/player/README.md](docs/player/README.md)
+- **Your own copy of Fallout 2** (GOG, Steam or Epic). Dustlight contains no game files.
+- **Windows 10 or 11, 64-bit**, and **DirectX 11 graphics** with at least 1 GB of video
+  memory. Onboard graphics are good enough.
+- **One art pack, for your screen's height:**
+
+| Your screen's height | For example | Art pack | Size |
+|---|---|---|---|
+| 960 to 1439 pixels | 1920×1080, 2560×1080 | **2x** | about 1.5 GB |
+| 1440 to 1919 pixels | 2560×1440, 3440×1440 | **3x** | about 3.2 GB, in parts |
+| 1920 pixels or more | 3840×2160 | **4x** | about 3.3 GB, in parts |
+
+A pack for a taller screen than yours shows only the original art, so go by the table. A
+smaller pack works on a taller screen and shows more of the map. Screens under 960 pixels
+tall can't show the HD art.
+
+1. Download the newest engine zip (`Dustlight-<version>-engine.zip`) from
+   [Releases](https://github.com/mrdushidush/dustlight/releases) and extract it into your
+   Fallout 2 folder (the one with `master.dat`), e.g. `C:\GOG Games\Fallout 2`.
+2. Download your art pack from [Nexus Mods](https://www.nexusmods.com/fallout2/mods/193)
+   (every part of it) and extract it into the same folder. The art goes into a new `hd`
+   folder.
+3. Start **`dustlight.exe`** from that folder.
+
+On its first start, Dustlight switches to borderless fullscreen at your desktop resolution,
+with the zoom that matches your art pack. **Ctrl+F8** switches between the HD and the
+original art, **Ctrl+F7** between the new and the original light, at any time. Settings are
+in `fallout2.cfg`; the README inside the download lists them (its template, with blanks like
+`{exe}` filled at release time, is [docs/player/README.md](docs/player/README.md#settings)).
+
+**Updating:** extract the new engine zip into the same folder and let it replace the files.
+Your art pack, settings and saves stay; the release notes say when a new art pack is needed.
+
+## Install for Fallout 1 (through Fallout Et Tu)
+
+[Fallout Et Tu](https://github.com/rotators/Fo1in2/releases), the Rotators team's mod,
+brings Fallout 1 into the Fallout 2 engine, and Dustlight plays it with its own Fallout 1 art.
+You need your own copies of **both** Fallout 1 and Fallout 2.
+
+1. Install Fallout Et Tu as its README says. It makes a `Fallout1in2` folder inside your
+   Fallout 2 folder.
+2. Extract the engine zip (0.9.4 or newer) into that `Fallout1in2` folder and let it replace
+   `ce.dat`.
+3. Extract a Fallout 2 art pack for your screen into the same folder, and the
+   [Fallout 1 art pack](https://www.nexusmods.com/fallout/mods/38) **of the same size**
+   (2x about 1.2 GB, 3x about 2.5 GB, 4x about 2.6 GB) there too. Et Tu uses much of
+   Fallout 2's art, so it needs both.
+4. Start **`dustlight.exe`** from the `Fallout1in2` folder.
+
+Rules, story and saves are Et Tu's. Tested with Et Tu 2.0.3911.
+
+## Questions
+
+**Is it free?** Yes, and it stays free. It is non-commercial, under the same license as
+Fallout 2 CE.
+
+**Does it change the game?** No. The maps, rules, story and dialogue are the same; nothing was
+painted over by hand and no content was added. Your existing saves load, and Dustlight
+changes nothing in what is saved.
+
+**Which versions of Fallout 2 work?** GOG, Steam and Epic. It has been tested with the Epic
+version so far (English, French and German); where another version's art differs, that art
+is shown at the original resolution.
+
+**Do I need Fallout 2 CE first?** No. Dustlight is Fallout 2 CE with an HD renderer added, and
+the engine zip brings everything. If you already use CE, your settings in `fallout2.cfg` are
+kept, except the screen settings on the first start.
+
+**Does it work with other mods?** Mods that change scripts, maps or text work as they do with
+CE. Art from a mod is shown as it is, at the original resolution, next to the HD art. The
+Restoration Project and Fallout Et Tu are tested; Fallout: Sonora and Fallout of Nevada
+aren't yet.
+
+**Mac, Linux, Steam Deck, phones?** Dustlight runs on Windows only (Direct3D 11). One player
+runs it on Linux through Wine (see [Known issues](#bugs-and-known-issues)); the Steam Deck
+hasn't been tried. Fallout 2 CE itself runs on Mac, Linux, Android and iOS, but without
+Dustlight's art and lighting.
+
+**Will my PC run it?** With DirectX 11 graphics and 1 GB of video memory, onboard graphics
+included. If it feels slow, set `quality=medium` (or `low`) under `[hd_light]` in
+`fallout2.cfg`.
+
+**What did AI make?** Characters and creatures use no AI: they are the original pixels,
+enlarged. The world, items, talking heads, interface and fonts are upscaled by an AI model,
+and the world is mixed back with the original pixels. More under
+[AI and credits](#ai-and-credits).
+
+**Windows warns about the exe.** It isn't signed, so Windows may say it is from an unknown
+publisher. Each release lists the SHA-256 checksums of its files in `SHA256SUMS.txt`.
+
+**How do I remove it?** Delete `dustlight.exe` and the `hd` folder (and `ce.dat`, unless you
+use Fallout 2 CE). Your saves stay.
+
+**Where is the HD art in this repository?** It isn't here: the art packs are downloads on
+Nexus Mods. This repository holds the engine's code and the pipeline that made the art.
+
+## Bugs and known issues
+
 - **Bugs:** please [report them here](https://github.com/mrdushidush/dustlight/issues/new?template=bug_report.yml),
-  not to Fallout 2 CE or the Et Tu team.
+  not to Fallout 2 CE or the Et Tu team, and attach the `debug.log` from your game folder.
 - **Tested with:** Fallout 2, the Restoration Project, and Fallout 1 through Fallout Et Tu
-  2.0.3911 (the Epic versions in English, on one PC so far). Fallout: Sonora hasn't been
-  tested with Dustlight yet; the support list in CE's README below is about CE.
+  2.0.3911 (the Epic versions, on one PC so far).
 - **Known issues:** the full list is in [docs/player/known_issues.md](docs/player/known_issues.md).
   On Linux through Wine, engine 0.9.4 and older can show every letter of the HD text in its
   own color; 0.9.5 should fix it (not yet confirmed there), and `ui_text=0` under `[hd]` in
   `fallout2.cfg` avoids it.
+
+## For developers
+
 - **What's new here:** `src/hd/` (the renderer, HD art store, lighting and HD interface),
   `tools/pipeline/` (the Python pipeline that makes the art), `docs/decisions/` (why it's
   built this way). Changes to CE's own files are kept to thin hooks.
@@ -37,6 +155,9 @@ you need your own copy of Fallout 2 (and of Fallout 1 too, for Fallout 1).
   `cmake --build out/build/windows-x64 --config RelWithDebInfo`.
 - **License:** the Sustainable Use License v1.0, as for CE ([LICENSE.md](LICENSE.md)): free and
   non-commercial.
+
+## AI and credits
+
 - **AI**, the same in both games: characters and creatures use no AI: they are the original
   pixels, enlarged with Scale2x. The world, items, talking heads, interface and fonts are upscaled by an AI model,
   [4x-UltraSharpV2](https://github.com/Kim2091/Kim2091-Models) by Kim2091, used with
@@ -44,233 +165,29 @@ you need your own copy of Fallout 2 (and of Fallout 1 too, for Fallout 1).
   ([support Kim2091's work](https://ko-fi.com/J3J3BCC3L)), and the world is mixed back with the
   original pixels. Much of the code was written with Claude under the author's direction.
   Decisions and reviews of the results are the author's.
+- **Fallout 2 Community Edition** by Alexander Batalov and the fallout2-ce contributors, and
+  **Fallout Et Tu** by the Rotators team.
+
+Dustlight is an unofficial fan project, not affiliated with or endorsed by Bethesda
+Softworks, ZeniMax Media or Interplay. Fallout is a trademark of ZeniMax Media Inc.
+
+## Support Dustlight
+
+It's free and stays free. If you enjoy it, a ⭐ on this repository and an endorsement on
+[Nexus Mods](https://www.nexusmods.com/fallout2/mods/193) help other players find it. Bug reports
+help too.
 
 ## Built on Fallout 2 Community Edition
 
-Dustlight is Fallout 2 CE with an HD renderer added. CE's own README follows, folded: it is
-about CE itself, so its download link and its Linux, Mac, Android and iOS instructions are
-CE's, not Dustlight's. Dustlight's engine and art come from the links at the top.
-
-<details>
-<summary>Fallout 2 CE's own README</summary>
-
-# Fallout 2: Community Engine
-
-Fallout 2:CE is a fully working re-implementation of the classic Fallout engine, optimized for a hassle-free experience on multiple platforms, including Windows, Mac, iOS, Android, and Linux.  It provides high resolution support, quality-of-life improvements, and dozens upon dozens of bug fixes.
-
-This is a fork of the original Fallout 2:CE project, which is no longer getting regular updates.
-
-Popular total conversion mods are supported:
- * [Fallout Et Tu](https://github.com/rotators/Fo1in2): Full Support.  Use v2.0+
- * [Fallout: Sonora](https://github.com/NovaRain/Fallout-Sonora-English): Full Support.
- * [Fallout 2 Restoration Project](https://github.com/BGforgeNet/Fallout2_Restoration_Project): Full Support.
- * Fallout of Nevada: Supported with minor tweaks needed.
- * [Olympus 2207](https://steamcommunity.com/sharedfiles/filedetails/?id=2509613179), Resurrection, Yesterday: partially work but not fully supported.
-
-CE has broad (though not total) compatibility with [Sfall](https://github.com/sfall-team/sfall) scripting extensions.  Many traditional Fallout mods work out of the box, including NPC Armor, Party Orders, FO2Tweaks (we recommend v14.5+), Talking Heads, VOCK, and many others.
-
-## Installation — [Download Latest CE Release](https://github.com/fallout2-ce/fallout2-ce/releases)
-
-You *must* own the game to play. Purchase your copy on [GOG](https://www.gog.com/game/fallout_2), [Epic Games](https://store.epicgames.com/p/fallout-2) or [Steam](https://store.steampowered.com/app/38410).
-
-Download CE from the link above, then extract the archive into your game folder. Launch `fallout2-ce.exe` on Windows (or the platform-specific executable) to play. CE has a lot of enhancements that require configuration. See [Configuration](#configuration) for examples.
-
-For detailed instructions on how to play on Mac, Linux, iOS, or Android, see the [Platform-specific instructions](#platform-specific-installation).
-
-## Quality of life benefits over vanilla Fallout
-
-* High resolution support
-* Party members can loot and barter in place of PC
-* Directly equip party members instead of convincing them to use the right equipment.
-* Expanded 2-column inventory, loot screens
-* Expanded 4-row barter screen
-* Expanded AP bar
-* Ctrl-click to quickly move items when bartering, looting, or stealing, and auto-balance caps
-* Music continues playing between maps
-* Auto open doors
-* Integrated "HELP" menu
-* 44.1 kHz stereo sound/music supported, in .ogg and .wav format as well as legacy .acm
-* Last used save slot is remembered
-* You can cancel elevator floor selection using ESC
-* Spiffy ammo meter with burst-mode segmentation
-* Item/Corpse/Container/Critter highlighting (configure using [mods/sfall-mods.ini](https://github.com/sfall-team/sfall/blob/master/artifacts/config_files/sfall-mods.ini))
-
-<table>
-  <tr>
-    <td align="center">
-    <img src="docs/images/two-column-inventory.jpg" alt="Expanded 2-column inventory" width="360"><br>
-    <sub>Expanded 2-column inventory</sub>
-    </td>
-    <td align="center">
-      <img src="docs/images/companion-equip.gif" alt="Companion equip screen" width="360"><br>
-      <sub>Companion equip screen</sub>
-    </td>
-
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="docs/images/party-member-loot.gif" alt="Party member loot" width="360"><br>
-      <sub>Party member loot</sub>
-    </td>
-    <td align="center">
-      <img src="docs/images/help-menu.gif" alt="Integrated HELP menu" width="360"><br>
-      <sub>Integrated HELP menu</sub>
-    </td>
-  </tr>
-</table>
-
-There are also dozens of small things that just work a little better than they did in the original.  Better pathfinding, fewer graphics glitches, less finicky weapon stacking, picking up items hidden behind scenery, and much more.
-
-## Configuration
-
-The main configuration file is `fallout2.cfg`. This contains original game config as well as new CE settings.
-
-Additional settings for screen resolution, UI customization, and map options are now integrated into the main `fallout2.cfg` file (previously part of `f2_res.ini` from Mash's HRP).
-
-Here are some important settings in `fallout2.cfg` under the `[screen]` and `[ui]` sections.  See [the example config](https://github.com/fallout2-ce/fallout2-ce/tree/refs/heads/main/files/fallout2.cfg) for a full list of settings.
-
-```ini
-[screen]
-resolution_x=1600 ; actual game window size (screen resolution), in pixels
-resolution_y=1080
-windowed=1 ; 0 = fullscreen
-scale=2 ; 1 = original scale, 2 = 2x scale, etc. (e.g. at scale 2 and screen resolution 1920x1080, in-game resolution will be 960x540, thus every pixel is twice as wide and tall)
-
-[ui]
-; Maximum number of columns shown in the main inventory and loot/steal windows (valid range: 1..2)
-inventory_columns=2
-
-; Set to 1 to expand the barter/trade window vertically, adding a 4th item slot per side (requires ce.dat)
-expand_barter_window=1
-
-[qol]
-; Allow opening party member inventory from the long-press context menu.
-party_trade_from_menu=1
-
-; Allow switching to companions' inventories in loot screens (and barter, in the future)
-party_loot_and_barter=1
-```
-
-**Recommendations:**
-- **Desktops**: Use any size you see fit.
-- **Tablets**: Set these values to logical resolution of your device, for example iPad Pro 11 is 1668x2388 (pixels), but its logical resolution is 834x1194 (points).
-- **Mobile phones**: Set height to 480, calculate width according to your device screen (aspect) ratio, for example Samsung S21 is 20:9 device, so the width should be 480 * 20 / 9 = 1067.
-
-In time this stuff will receive an in-game interface, right now you have to do it manually. To see all currently working fallout2.cfg settings, just run the game once and quit. It will be automatically updated with defaults for every supported setting.
-*Note*: Use of the IFACE_BAR settings requires the `f2_res.dat` file, which contains graphical assets. Various versions are available, but one compatible with the above settings can be found here: [f2_res.dat](https://github.com/fallout2-ce/fallout2-ce/raw/refs/heads/main/files/f2_res.dat)
-
-Note: There are a few settings that are still configured in `ddraw.ini`.  They will be migrated to cfg over time.
-
-## Platform-specific installation
-
-### Windows
-
-[Download](https://github.com/fallout2-ce/fallout2-ce/releases) and unzip into your `Fallout2` folder. Launch the game using `fallout2-ce.exe`.
-
-### Linux
-
-- Use Windows installation as a base - it contains data assets needed to play. Copy `Fallout2` folder somewhere, for example `/home/john/Desktop/Fallout2`.
-
-- Alternatively you can extract the needed files from the GoG installer:
-
-```console
-$ sudo apt install innoextract
-$ innoextract ~/Downloads/setup_fallout_2_1.02_gog_v1_\(77792\).exe -d Fallout2
-```
-
-- Download the Linux release archive, extract `fallout2-ce` and `ce.dat`, and copy them into this folder.
-
-- Run `./fallout2-ce`.
-
-### macOS
-
-> **NOTE**: macOS 10.11 (El Capitan) or higher is required. Runs natively on Intel-based Macs and Apple Silicon.
-
-- Use Windows installation as a base - it contains data assets needed to play. Copy `Fallout2` folder somewhere, for example `/Applications/Fallout2`.
-
-- Alternatively you can use Fallout 2 from Macplay/The Omni Group as a base - you need to extract game assets from the original bundle. Mount CD/DMG, right click `Fallout 2` -> `Show Package Contents`, navigate to `Contents/Resources`. Copy `GameData` folder somewhere, for example `/Applications/Fallout2`.
-
-- Or if you're a Terminal user and have Homebrew installed you can extract the needed files from the GoG installer.  **Note**: You must use "Offline backup game installer", not the main game installer.
-
-```console
-$ brew install innoextract
-$ innoextract ~/Downloads/setup_fallout_2_1.02_gog_v1_\(77792\).exe -d fallout2
-$ mv fallout2 /Applications/Fallout2
-```
-
-- [Download](https://github.com/fallout2-ce/fallout2-ce/releases) and copy `Fallout II Community Edition.app` to this folder.
-
-- Run `Fallout II Community Edition.app`.
-
-### Android
-
-> **NOTE**: Fallout 2 was designed with mouse in mind. There are many controls that require precise cursor positioning, which is not possible with fingers. Current control scheme resembles trackpad usage:
-- One finger moves mouse cursor around.
-- Tap one finger for left mouse click.
-- Tap two fingers for right mouse click (switches mouse cursor mode).
-- Move two fingers to scroll current view (map view, worldmap view, inventory scrollers).
-
-> **NOTE**: From Android standpoint release and debug builds are different apps. Both apps require their own copy of game assets and have their own savegames. This is intentional. As a gamer just stick with release version and check for updates.
-
-- Download the Android [release](https://github.com/fallout2-ce/fallout2-ce/releases), which contains an .apk file and `ce.dat`.
-
-- Use Windows installation as a base - it contains data assets needed to play. Copy `Fallout2` folder to your device, for example to `Downloads`. You need `master.dat`, `critter.dat`, `patch000.dat`, and `data` folder. Watch for file names - keep (or make) them lowercased (see [Configuration](#configuration)).  Copy `ce.dat` into this folder.
-
-- Copy `fallout2-ce.apk` from the release to your device. Open it with file explorer, follow instructions (install from unknown source).
-
-- When you run the game for the first time it will immediately present file picker. Select the folder from the first step. Wait until this data is copied. A loading dialog will appear, just wait for about 30 seconds. If you're installing total conversion mod or localized version with a large number of unpacked resources in `data` folder it can take up to 20 minutes. Once copied, the game will start automatically.
-
-### iOS
-
-> **NOTE**: See Android note on controls.
-
-- Download `fallout2-ce.ipa`. Use sideloading applications ([AltStore](https://altstore.io/) or [Sideloadly](https://sideloadly.io/)) to install it to your device. Alternatively you can always build from source with your own signing certificate.
-
-- Run the game once. You'll see error message saying "Couldn't find/load text fonts". This step is needed for iOS to expose the game via File Sharing feature.
-
-- Use Finder (macOS Catalina and later) or iTunes (Windows and macOS Mojave or earlier) to copy `master.dat`, `critter.dat`, `patch000.dat`, `ce.dat`, and `data` folder to "Fallout 2" app ([how-to](https://support.apple.com/HT210598)). Watch for file names - keep (or make) them lowercased (see [Configuration](#configuration)).
-
--
-
-**Controls on iPad:**
-
-- One-finger tap → left click; hold → left button held.
-- Two-finger tap → right click (cycles cursor mode between walk and attack).
-- One-finger drag → scroll map / windows.
-- Two-finger drag → mouse wheel.
-- **Three-finger swipe down → ESC** (opens options / main menu).
-- **Four-finger long press → F6** (quicksave). Hold four fingers on the screen for about half a second.
-- **Three-finger long press → hold Shift** (highlights interactable objects — containers, doors, items — while held).
-- Taps on the HUD (interface bar / end-turn / end-combat buttons) act as direct touches so small buttons are easy to hit without aiming.
-- A Bluetooth keyboard works for everything else (numbered dialog choices, load game, etc.).
-
-### Browser
-
-> **NOTE**: WebAssembly build with emscripten
-```
-docker run --rm -v $(pwd):/src emscripten/emsdk:3.1.74 sh -c 'git config --global --add safe.directory "*" && mkdir -p build && cd build && emcmake cmake ../ -DCMAKE_TOOLCHAIN_FILE=../cmake/toolchain/Emscripten.cmake && emmake make'
-```
-- Demo available at https://github.com/ololoken/fallout2-ce-ems.git
-
-
-## Contributing
-
-For build instructions and contributor notes, see [CONTRIBUTING.md](CONTRIBUTING.md).
-
-Integrating Sfall goodies is the top priority. Quality of life updates are OK too.  In any case open up an issue with your suggestion or to notify other people that something is being worked on.
-
-For current sfall compatibility status and the remaining work needed to close gaps, see [SFALL_COMPATIBILITY.md](SFALL_COMPATIBILITY.md).
-
-## For modders
-
-* Robust (though not 100%) Sfall opcode and hook support
-* .ogg/.wav support for map music
-* .png support for static assets (must be 8bit indexed)
-* .zip support for .dat archives
-* Working BIS mapper
-
-## License
-
-The source code is this repository is available under the [Sustainable Use License](LICENSE.md).
-
-</details>
+Dustlight is [Fallout 2 Community Edition](https://github.com/fallout2-ce/fallout2-ce) (CE),
+the open-source rebuild of the Fallout 2 engine, with an HD renderer added. So it has CE's
+improvements over the original game too, such as the 2-column inventory and loot screens,
+the 4-row barter screen, companions who loot and barter for you and can be equipped
+directly, Ctrl-click to move items, doors that open by themselves, the in-game HELP menu,
+dozens of bug fixes, and broad compatibility with sfall mods. Dustlight takes in CE's
+changes before each engine release.
+
+CE's own README, with CE's downloads and its instructions for Mac, Linux, Android and iOS
+(CE without Dustlight's art), is on [CE's page](https://github.com/fallout2-ce/fallout2-ce#readme).
+For working on the engine, see [CONTRIBUTING.md](CONTRIBUTING.md) and
+[SFALL_COMPATIBILITY.md](SFALL_COMPATIBILITY.md).

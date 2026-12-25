@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and help (Fallout 2)
+    url: https://www.nexusmods.com/fallout2/mods/193?tab=posts
+    about: Install questions, settings, or what you think of it, in the Posts tab of Dustlight's Nexus Mods page.
+  - name: Questions and help (Fallout 1)
+    url: https://www.nexusmods.com/fallout/mods/38?tab=posts
+    about: The same for Fallout 1 through Fallout Et Tu, on its own Nexus Mods page.
+  - name: Talk about Dustlight on NMA
+    url: https://www.nma-fallout.com/threads/dustlight-hd-art-and-new-lighting-for-fallout-2-free-beta-partly-ai-upscaled.223453/
+    about: The Dustlight thread on No Mutants Allowed, the Fallout community forum.
