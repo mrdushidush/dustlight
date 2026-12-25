@@ -28,7 +28,8 @@ you need your own copy of Fallout 2 (and of Fallout 1 too, for Fallout 1).
   tested with Dustlight yet; the support list in CE's README below is about CE.
 - **Known issues:** the full list is in [docs/player/known_issues.md](docs/player/known_issues.md).
   On Linux through Wine, engine 0.9.4 and older can show every letter of the HD text in its
-  own color; `ui_text=0` under `[hd]` in `fallout2.cfg` avoids it.
+  own color; 0.9.5 should fix it (not yet confirmed there), and `ui_text=0` under `[hd]` in
+  `fallout2.cfg` avoids it.
 - **What's new here:** `src/hd/` (the renderer, HD art store, lighting and HD interface),
   `tools/pipeline/` (the Python pipeline that makes the art), `docs/decisions/` (why it's
   built this way). Changes to CE's own files are kept to thin hooks.

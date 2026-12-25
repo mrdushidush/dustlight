@@ -840,7 +840,21 @@ bool hdArtInit()
 
     gState = new State();
     gState->roots = hdArtDirs(&gGameConfig);
-    configGetInt(&gGameConfig, "hd", "vram_budget_mb", &gState->budgetMb, 1024);
+    // The art pool is made at full size up front. By default it takes a
+    // quarter of the card's own memory, 256 to 1024 MB: 1024 (as before
+    // 0.9.5) from 4 GB up, 256 on onboard graphics and 1 GB cards. The
+    // longest play session on record used 61 pages (244 MB); past that the
+    // least recently used pages are evicted and refilled on a revisit.
+    int budgetSetting = 0;
+    configGetInt(&gGameConfig, "hd", "vram_budget_mb", &budgetSetting, 0);
+    if (budgetSetting > 0) {
+        gState->budgetMb = budgetSetting;
+    } else {
+        unsigned long long dedicatedMb = presenterDedicatedVideoMemory() >> 20;
+        gState->budgetMb = static_cast<int>(std::clamp<unsigned long long>(dedicatedMb / 4, 256, 1024));
+        debugPrint("HD: art pool %d MB: a quarter of %llu MB dedicated video memory, 256 to 1024 ([hd] vram_budget_mb sets it)\n",
+            gState->budgetMb, dedicatedMb);
+    }
     int force = 0;
     configGetInt(&gGameConfig, "hd_debug", "hd_force_original", &force, 0);
     gState->forceOriginal = force != 0;

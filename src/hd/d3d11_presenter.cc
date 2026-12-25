@@ -258,6 +258,7 @@ float4 psUi(VSOut i) : SV_Target
         int width = 0;
         int height = 0;
         bool vsync = false;
+        unsigned long long dedicatedVideoMemory = 0; // the adapter's own, DXGI_ADAPTER_DESC
 
         ComPtr<ID3D11Device> device;
         ComPtr<ID3D11DeviceContext> context;
@@ -733,6 +734,11 @@ ID3D11DeviceContext* presenterContext()
     return gState != nullptr ? gState->context.Get() : nullptr;
 }
 
+unsigned long long presenterDedicatedVideoMemory()
+{
+    return gState != nullptr ? gState->dedicatedVideoMemory : 0;
+}
+
 bool presenterVideoMemory(unsigned long long* usage, unsigned long long* budget)
 {
     if (gState == nullptr) {
@@ -843,6 +849,7 @@ bool presenterCreate(SDL_Window* window, int width, int height)
     if (SUCCEEDED(adapter->GetDesc(&adapterDesc))) {
         char name[128] = {};
         WideCharToMultiByte(CP_UTF8, 0, adapterDesc.Description, -1, name, sizeof(name) - 1, nullptr, nullptr);
+        gState->dedicatedVideoMemory = adapterDesc.DedicatedVideoMemory;
         debugPrint("HD: GPU: %s, %llu MB dedicated video memory%s\n", name,
             static_cast<unsigned long long>(adapterDesc.DedicatedVideoMemory >> 20), warp != 0 ? " (WARP, [hd_debug] d3d_warp=1)" : "");
     }

@@ -2,6 +2,22 @@
 
 ## {version}
 
+A new engine only: the art packs stay as they are (0.9.2-beta for Fallout 2, 0.9.4-beta for
+Fallout 1).
+
+- HD text: on some systems every letter showed in its own color (seen on Linux through
+  Wine, with Intel HD Graphics 4000). The text now gets its color in a simpler way that
+  should work there too; it hasn't been confirmed on such a system yet.
+- Less video memory on smaller graphics cards: the HD art now takes a quarter of the card's
+  own video memory, from 256 MB up to 1 GB (1 GB as before on cards with 4 GB or more).
+  `[hd] vram_budget_mb` in `fallout2.cfg` sets it by hand.
+- From Fallout 2 Community Edition: game speed keys as in sfall, Ctrl+Numpad 0 to 3 for
+  50%, 100%, 200% and 300% (`[speed]` in `fallout2.cfg`); in a companion's loot screen you
+  can reload their weapon, give them drugs and drop their items; after loading a save, a chem
+  no longer raises your stats past its usual two doses; no crosshair cursor while sneaking.
+
+## 0.9.4-beta
+
 A new engine only for Fallout 2: the 0.9.2-beta art packs stay as they are.
 
 - Fallout 1: the engine also plays Fallout 1 through the Fallout Et Tu mod, with its own

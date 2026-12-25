@@ -20,7 +20,8 @@ namespace fallout::hd {
 //   map_gpu=1                 the map drawn on the GPU (default 1; d3d11 only), hd/map_layer.h
 //   hd_art=1                  HD art in the GPU map (default 1), hd/hd_art.h
 //   hd_art_dir=<data_root>\hdpack   HD art packs (default "hd"; "a|b": folders searched in order)
-//   vram_budget_mb=512        GPU memory for HD art
+//   vram_budget_mb=0          GPU memory for HD art in MB (default 0: a quarter of the
+//                             card's own memory, 256 to 1024), hd/hd_art.cc
 //   ui_hd=1                   HD art in CE's own screens (default 1, hd/ui_layer.h)
 //   edge_fill=0               tiling HD art (floors, roofs, walls) keeps the 1x mask's saw-tooth edge
 //   edge_clamp=1              tiling HD art's edge cells kept within the original colors

@@ -4,7 +4,8 @@
   `debug.log` (the game writes it in its folder, fresh at each start).
 - **Linux, through Wine:** a player runs Fallout 1 through Et Tu this way (the Steam
   versions, Intel HD Graphics 4000). With engine 0.9.4 and older, each letter of the HD text
-  can show in its own color there; `ui_text=0` under `[hd]` in `fallout2.cfg` avoids it.
+  can show in its own color there. 0.9.5 should fix that, though it hasn't been confirmed on
+  such a system yet; if it still happens, `ui_text=0` under `[hd]` in `fallout2.cfg` avoids it.
 - **The 4x pack hasn't been seen on a real 4K screen yet.** It passes the same checks in a
   3440×1920 window on the test PC.
 - **Tested with the Epic Games version of Fallout 2, in English, French and German.** The GOG

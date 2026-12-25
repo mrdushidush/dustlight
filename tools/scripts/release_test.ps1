@@ -81,6 +81,26 @@ if ($Install) {
             Where-Object { $_.Path -and $_.Path.StartsWith($test, [StringComparison]::OrdinalIgnoreCase) }) {
         throw "The game is running from $test."
     }
+    # A folder with Play launchers is one someone plays in: the mirror would delete the launchers
+    # and the settings there. Use a disposable working_copy.
+    $launchers = @(Get-ChildItem $root -File -ErrorAction SilentlyContinue | Where-Object { $_.Name -match '^Play.*\.(bat|cmd)$' })
+    if ($launchers) {
+        throw "$root has launchers ($(($launchers | ForEach-Object Name) -join ', ')): someone plays there; -Install would wipe it. Use a disposable working_copy."
+    }
+    # Saves in the folder (some test copies get played in): backed up before the mirror wipes
+    # them, put back after the install. Fallout 2's slot 1 is the exception: the tours' copy of
+    # the campaign save goes there, as before.
+    $saveBackups = @()
+    $stamp = Get-Date -Format 'yyyy-MM-dd_HHmmss'
+    foreach ($dir in @(@($root, $test) | Select-Object -Unique | ForEach-Object { Join-Path $_ 'data\savegame' })) {
+        if (-not (Test-Path $dir) -or -not (Get-ChildItem $dir -Directory -Filter 'SLOT*')) { continue }
+        $name = ($dir.Substring((Split-Path $root -Parent).TrimEnd('\').Length).Trim('\')) -replace '\\', '-'
+        $backup = Join-Path $data "backups\$name-$stamp"
+        Invoke-Native { robocopy.exe $dir $backup /E /NFL /NDL /NJH /NJS /NP /R:1 /W:1 } | Out-Null
+        if ($LASTEXITCODE -ge 8) { throw "robocopy failed backing up $dir ($LASTEXITCODE)" }
+        $saveBackups += [pscustomobject]@{ Dir = $dir; Backup = $backup }
+        Write-Step "Saves backed up: $dir -> $backup"
+    }
     Write-Step "Fresh copy of $pristine -> $root"
     Invoke-Native { robocopy.exe $pristine $root /MIR /NFL /NDL /NJH /NJS /NP /R:1 /W:1 } | Out-Null
     if ($LASTEXITCODE -ge 8) { throw "robocopy failed ($LASTEXITCODE)" }
@@ -138,6 +158,14 @@ if ($Install) {
         New-Item -ItemType Directory -Force $target | Out-Null
         Copy-Item (Join-Path $save '*') $target -Recurse -Force
         Write-Step 'Copied the save slot 1 the tours load (test only)'
+    }
+    foreach ($b in $saveBackups) {
+        $skip = @()
+        if ($EtTuZip -eq '' -and $b.Dir -eq (Join-Path $test 'data\savegame')) { $skip = @('/XD', 'SLOT01') }
+        Invoke-Native { robocopy.exe $b.Backup $b.Dir /E @skip /NFL /NDL /NJH /NJS /NP /R:1 /W:1 } | Out-Null
+        if ($LASTEXITCODE -ge 8) { throw "robocopy failed restoring $($b.Dir) ($LASTEXITCODE)" }
+        Write-Step "Saves put back into $($b.Dir)$(if ($skip) { ' (slot 1 = the tours'' copy)' })"
+        $global:LASTEXITCODE = 0  # robocopy's 1 means "copied", not a failure
     }
     $markers = @(Join-Path $test "hd\pack_$($Tier)x.json")
     if ($EtTuZip -ne '') { $markers += Join-Path $test "hd-fo1\pack_$($Tier)x.json" }
