@@ -8,6 +8,7 @@
 #include "draw.h"
 #include "hd/draw_recorder.h"
 #include "input.h"
+#include "map.h"
 #include "memory.h"
 #include "object.h"
 #include "settings.h"
