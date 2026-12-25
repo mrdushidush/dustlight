@@ -14,7 +14,11 @@ Fallout 1).
 - From Fallout 2 Community Edition: game speed keys as in sfall, Ctrl+Numpad 0 to 3 for
   50%, 100%, 200% and 300% (`[speed]` in `fallout2.cfg`); in a companion's loot screen you
   can reload their weapon, give them drugs and drop their items; after loading a save, a chem
-  no longer raises your stats past its usual two doses; no crosshair cursor while sneaking.
+  no longer raises your stats past its usual two doses; no crosshair cursor while sneaking;
+  a possible crash after changing maps (with an item outlined under the mouse); after loading
+  a save during combat, the combat lights on the interface bar no longer stay on; in combat,
+  characters no longer pick a melee weapon that needs ammo they don't have (a power fist
+  without cells, for example).
 
 ## 0.9.4-beta
 
