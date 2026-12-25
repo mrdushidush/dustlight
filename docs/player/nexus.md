@@ -41,8 +41,10 @@ from the game, showing that art.
 reviews of the results are the author's.
 
 **Requirements**
-- Your own Fallout 2 (GOG, Steam or Epic), Windows 10/11 64-bit, a DirectX 11 GPU with
-  4 GB of video memory or more, and a screen at least 960 pixels tall for the HD art.
+- Your own Fallout 2 (GOG, Steam or Epic), Windows 10/11 64-bit, DirectX 11 graphics with
+  1 GB of video memory or more (onboard graphics are good enough; if the game feels slow, set
+  `quality=medium` under `[hd_light]` in `fallout2.cfg`), and a screen at least 960 pixels
+  tall for the HD art.
 
 **Downloads:** the **engine** (small) and **one art pack** for your screen's height:
 - 1080 pixels tall (1920×1080, 2560×1080): **2x** ({size_2x})

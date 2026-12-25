@@ -26,6 +26,9 @@ you need your own copy of Fallout 2 (and of Fallout 1 too, for Fallout 1).
 - **Tested with:** Fallout 2, the Restoration Project, and Fallout 1 through Fallout Et Tu
   2.0.3911 (the Epic versions in English, on one PC so far). Fallout: Sonora hasn't been
   tested with Dustlight yet; the support list in CE's README below is about CE.
+- **Known issues:** the full list is in [docs/player/known_issues.md](docs/player/known_issues.md).
+  On Linux through Wine, engine 0.9.4 and older can show every letter of the HD text in its
+  own color; `ui_text=0` under `[hd]` in `fallout2.cfg` avoids it.
 - **What's new here:** `src/hd/` (the renderer, HD art store, lighting and HD interface),
   `tools/pipeline/` (the Python pipeline that makes the art), `docs/decisions/` (why it's
   built this way). Changes to CE's own files are kept to thin hooks.
@@ -41,9 +44,14 @@ you need your own copy of Fallout 2 (and of Fallout 1 too, for Fallout 1).
   original pixels. Much of the code was written with Claude under the author's direction.
   Decisions and reviews of the results are the author's.
 
-The rest of this file is Fallout 2 CE's own README.
+## Built on Fallout 2 Community Edition
 
----
+Dustlight is Fallout 2 CE with an HD renderer added. CE's own README follows, folded: it is
+about CE itself, so its download link and its Linux, Mac, Android and iOS instructions are
+CE's, not Dustlight's. Dustlight's engine and art come from the links at the top.
+
+<details>
+<summary>Fallout 2 CE's own README</summary>
 
 # Fallout 2: Community Engine
 
@@ -263,3 +271,5 @@ For current sfall compatibility status and the remaining work needed to close ga
 ## License
 
 The source code is this repository is available under the [Sustainable Use License](LICENSE.md).
+
+</details>

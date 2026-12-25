@@ -27,8 +27,9 @@ sharper.
 ## What you need
 
 - **Your own copy of Fallout 2** (GOG, Steam or Epic). {name} contains no game files.
-- **Windows 10 or 11, 64-bit**, and a **DirectX 11 graphics card** with at least 4 GB of
-  video memory.
+- **Windows 10 or 11, 64-bit**, and **DirectX 11 graphics** with at least 1 GB of video
+  memory. Onboard graphics are good enough; if the game feels slow, set `quality=medium`
+  under `[hd_light]` in `fallout2.cfg` (see Settings below).
 - The **art pack for your screen's height**. Download the engine and **one** art pack:
 
 | Your screen's height | For example | Art pack | Download |

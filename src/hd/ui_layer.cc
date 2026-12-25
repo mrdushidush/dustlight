@@ -50,7 +50,7 @@ namespace {
     constexpr char kShaderSource[] = R"hlsl(
 struct UiSprite {
     int4 dest; // x, y, width, height in target texels
-    int4 src;  // art: pool x, y, page, flags | dim << 8; glyph: atlas x, y, slice, palette index; backdrop: unused
+    int4 src;  // art: pool x, y, page, flags | dim << 8; glyph: atlas x, y, slice, color 0xRRGGBB; backdrop: unused
 };
 StructuredBuffer<UiSprite> gSprites : register(t0);
 Texture2DArray<float4> gPool : register(t1);
@@ -119,7 +119,12 @@ float4 psGlyph(VSOut i) : SV_Target
     UiSprite s = gSprites[i.sprite];
     int2 t = int2(i.pos.xy) - s.dest.xy;
     float c = gFonts.Load(int4(s.src.xy + t, s.src.z, 0));
-    return float4(gPalette[s.src.w].rgb * c, c);
+    // The color comes as RGB, not as a palette index: gPalette[s.src.w]
+    // gave each letter its own color on an Intel HD 4000 under Wine (the
+    // index read was the glyph's atlas x), while psSprite reads src.w fine.
+    uint rgb = uint(s.src.w);
+    float3 color = float3((rgb >> 16) & 0xFF, (rgb >> 8) & 0xFF, rgb & 0xFF) / 255.0;
+    return float4(color * c, c);
 }
 )hlsl";
 
@@ -368,6 +373,18 @@ float4 psGlyph(VSOut i) : SV_Target
         presenterContext()->UpdateSubresource(gState->palette.Get(), 0, nullptr, colors, 0, 0);
     }
 
+    // A text color as psGlyph takes it: color.pal's entry (as in
+    // updatePalette) as 0xRRGGBB.
+    int glyphColor(int index)
+    {
+        const unsigned char* c = gState->cmapSnapshot + (index & 0xFF) * 3;
+        int rgb = 0;
+        for (int i = 0; i < 3; i++) {
+            rgb = (rgb << 8) | (c[i] <= 63 ? c[i] << 2 : 0);
+        }
+        return rgb;
+    }
+
     // The window's target exists at this size and scale (else it's made,
     // to be drawn in full).
     bool ensureTarget(WindowTarget& t, const UiWindow& s, int scale)
@@ -453,7 +470,7 @@ float4 psGlyph(VSOut i) : SV_Target
                 addPass(PassGlyph, nullptr, 0);
                 for (int pass = op.shadow ? 0 : 1; pass < 2; pass++) {
                     int shift = pass == 0 ? scale : 0;
-                    int color = pass == 0 ? op.shadowColor : op.color;
+                    int color = glyphColor(pass == 0 ? op.shadowColor : op.color);
                     for (const UiGlyphPlace& g : op.glyphs) {
                         int x;
                         int y;

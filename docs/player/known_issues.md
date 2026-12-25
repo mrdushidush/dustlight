@@ -2,6 +2,9 @@
   should work (the renderer is plain DirectX 11, and its HD picture passes the same checks
   on Microsoft's software renderer), but haven't been tried yet. Please report problems with your
   `debug.log` (the game writes it in its folder, fresh at each start).
+- **Linux, through Wine:** a player runs Fallout 1 through Et Tu this way (the Steam
+  versions, Intel HD Graphics 4000). With engine 0.9.4 and older, each letter of the HD text
+  can show in its own color there; `ui_text=0` under `[hd]` in `fallout2.cfg` avoids it.
 - **The 4x pack hasn't been seen on a real 4K screen yet.** It passes the same checks in a
   3440×1920 window on the test PC.
 - **Tested with the Epic Games version of Fallout 2, in English, French and German.** The GOG
