@@ -455,8 +455,8 @@ opencode.json
 *.bmp
 *.tga
 *.webp
-# ...except the README's looping before/after picture (exempt in check-staged.sh too)
-!docs/media/hero.webp
+# ...except the README's own pictures (exempt in check-staged.sh too)
+!docs/media/*.webp
 *.dds
 *.ktx
 *.ktx2

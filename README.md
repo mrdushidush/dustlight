@@ -1,14 +1,47 @@
-# Dustlight
+<p align="center"><a href="https://mrdushidush.github.io/dustlight/">
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="docs/media/hero-still.webp">
+<source media="(max-width: 600px)" srcset="docs/media/hero-phone.webp">
+<img src="docs/media/hero.webp" width="1280" alt="The Dustlight website: New Reno at night switches from the original game to HD art, then to the new light, and the neon sign DUSTLIGHT comes on above a rusty console. The world map opens, and the same happens at the campfire in Arroyo.">
+</picture>
+</a></p>
 
-**Fallout 1 and 2 with HD art and new lighting. The same games, sharper, lit by their own fires, lamps and neon.**
+<p align="center">
+<a href="https://www.nexusmods.com/fallout2/mods/193"><img src="docs/media/key-fallout-2.webp" width="265" alt="Get it for Fallout 2 on Nexus Mods"></a>
+<a href="https://www.nexusmods.com/fallout/mods/38"><img src="docs/media/key-fallout-1.webp" width="265" alt="Get it for Fallout 1 on Nexus Mods"></a>
+<a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/key-website.webp" width="265" alt="Open the Dustlight website and play with the light"></a>
+</p>
 
-![Four night scenes from Fallout 2, each changing from the original to Dustlight: a campfire in Arroyo, a sign in New Reno, a burning barrel in the Den and a New Reno club](docs/media/hero.webp)
+# Dustlight: Fallout 1 and 2 in HD
 
-**[Download the engine](https://github.com/mrdushidush/dustlight/releases)** · **[Fallout 2 art packs](https://www.nexusmods.com/fallout2/mods/193)** · **[Fallout 1 art packs](https://www.nexusmods.com/fallout/mods/38)** · [Install](#install-for-fallout-2) · [Questions](#questions) · [Report a bug](https://github.com/mrdushidush/dustlight/issues/new?template=bug_report.yml)
+**War never changes. The lighting did.** Dustlight is a free mod that draws every location of
+Fallout 2, and of Fallout 1 through Fallout Et Tu, in HD, lit by its own fires, lamps and neon.
+The same games, the same rules, and your old saves still load.
+
+**[Download the engine](https://github.com/mrdushidush/dustlight/releases)** · [Install](#install-for-fallout-2) · [Questions](#questions) · [Known issues](#bugs-and-known-issues) · [Report a bug](https://github.com/mrdushidush/dustlight/issues/new?template=bug_report.yml) · [For developers](#for-developers)
 
 ⭐ **Like what you see? Star this repository** (the button at the top right). It's free, and it helps other Fallout players find Dustlight.
 
 ## See the difference
+
+<p align="center">
+<a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/wipe-gas-station.webp" width="405" alt="The old gas station near Navarro in Fallout 2. A bar of light slides across, with the original on its left and Dustlight on its right."></a>
+<a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/wipe-vault-city.webp" width="405" alt="Vault City in Fallout 2. A bar of light slides across, with the original on its left and Dustlight on its right."></a>
+</p>
+
+<p align="center"><i>You see a gas station. It is out of gas.<br>You see the Tap House. Vault City serves nothing stronger than rules.</i></p>
+
+<p align="center">
+<a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/wipe-enclave.webp" width="405" alt="The Enclave in Fallout 2. A bar of light slides across, with the original on its left and Dustlight on its right."></a>
+<a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/wipe-brotherhood.webp" width="405" alt="The Brotherhood of Steel in Fallout 1. A bar of light slides across, with the original on its left and Dustlight on its right."></a>
+</p>
+
+<p align="center"><i>You see the Enclave at work. They would prefer that you didn’t.<br>You see paladins in power armor. Be polite.</i></p>
+
+In the game, **Ctrl+F8** switches between the HD and the original art, and **Ctrl+F7** between the new and the original light. On [the website](https://mrdushidush.github.io/dustlight/) you can press both buttons yourself.
+
+<details>
+<summary><b>Eight more places, side by side</b></summary>
 
 The original is on the left, Dustlight on the right. Click a picture to see it larger.
 
@@ -18,11 +51,20 @@ The original is on the left, Dustlight on the right. Click a picture to see it l
 | ![Vault City by day](docs/media/compare-vaultcity-day.jpg) **Vault City, day** | ![Redding by day](docs/media/compare-redding-day.jpg) **Redding, day** |
 | ![NCR by day](docs/media/compare-ncr-day.jpg) **NCR, day** | ![Junktown's gate at night in Fallout 1](docs/media/compare-fo1-junktown-night.jpg) **Fallout 1: Junktown, night** |
 
-In the game, **Ctrl+F8** switches between the HD and the original art, and **Ctrl+F7** between the new and the original light.
+</details>
 
-## What it is
+## One minute in the wasteland
 
-Dustlight is a free mod for Fallout 2, and for Fallout 1 through Fallout Et Tu.
+<p align="center">
+<a href="https://mrdushidush.github.io/dustlight/#film"><img src="docs/media/film-tv.webp" width="590" alt="An old television playing the Dustlight film: Arroyo at night, switched between the original game, HD art and the new light"></a>
+<a href="https://mrdushidush.github.io/dustlight/#film"><img src="docs/media/film-handheld.webp" width="200" alt="A rusty handheld playing the short version of the film"></a>
+</p>
+
+<p align="center">Seven places, filmed in the game. <a href="https://mrdushidush.github.io/dustlight/#film"><b>Watch the whole film on the website</b></a>.</p>
+
+## What changes, and what doesn't
+
+<p align="center"><img src="docs/media/character-sheet.webp" width="810" alt="A green terminal lists: world and items 2x to 4x, people and creatures original pixels, talking heads HD, colored light new, soft shadows new, rules and story unchanged, your saves still load, price free. A paper card next to it explains each line in turn."></p>
 
 - **HD art:** floors, walls, scenery, items, every critter and animation, talking heads, the
   interface and the fonts are drawn at 2, 3 or 4 times their original size.
@@ -35,6 +77,8 @@ Dustlight is a free mod for Fallout 2, and for Fallout 1 through Fallout Et Tu.
 It is a **modified version** of Fallout 2 Community Edition (see [NOTICE.md](NOTICE.md)) and
 runs on Windows with Direct3D 11. This repository holds no game data and no HD art; to play,
 you need your own copy of Fallout 2 (and of Fallout 1 too, for Fallout 1).
+
+<p align="center"><img src="docs/media/survival-guide.webp" width="810" alt="Survival guide: getting it running. Four steps, and none of them involve radscorpions."></p>
 
 ## Install for Fallout 2
 
@@ -55,13 +99,14 @@ A pack for a taller screen than yours shows only the original art, so go by the 
 smaller pack works on a taller screen and shows more of the map. Screens under 960 pixels
 tall can't show the HD art.
 
-1. Download the newest engine zip (`Dustlight-<version>-engine.zip`) from
+1. Pick your art pack from the table.
+2. Download the newest engine zip (`Dustlight-<version>-engine.zip`) from
    [Releases](https://github.com/mrdushidush/dustlight/releases) and extract it into your
    Fallout 2 folder (the one with `master.dat`), e.g. `C:\GOG Games\Fallout 2`.
-2. Download your art pack from [Nexus Mods](https://www.nexusmods.com/fallout2/mods/193)
+3. Download your art pack from [Nexus Mods](https://www.nexusmods.com/fallout2/mods/193)
    (every part of it) and extract it into the same folder. The art goes into a new `hd`
    folder.
-3. Start **`dustlight.exe`** from that folder.
+4. Start **`dustlight.exe`** from that folder.
 
 On its first start, Dustlight switches to borderless fullscreen at your desktop resolution,
 with the zoom that matches your art pack. **Ctrl+F8** switches between the HD and the
@@ -92,48 +137,105 @@ Rules, story and saves are Et Tu's. Tested with Et Tu 2.0.3911.
 
 ## Questions
 
-**Is it free?** Yes, and it stays free. It is non-commercial, under the same license as
+<p align="center"><img src="docs/media/elder.webp" width="640" alt="The Elder of Arroyo, talking: You have come far, Chosen One, and you carry questions. Ask."></p>
+
+<details>
+<summary><b>Is it free?</b></summary>
+
+Yes, and it stays free. It is non-commercial, under the same license as
 Fallout 2 CE.
 
-**Does it change the game?** No. The maps, rules, story and dialogue are the same; nothing was
+</details>
+
+<details>
+<summary><b>Does it change the game?</b></summary>
+
+No. The maps, rules, story and dialogue are the same; nothing was
 painted over by hand and no content was added. Your existing saves load, and Dustlight
 changes nothing in what is saved.
 
-**Which versions of Fallout 2 work?** GOG, Steam and Epic. It has been tested with the Epic
+</details>
+
+<details>
+<summary><b>Which versions of Fallout 2 work?</b></summary>
+
+GOG, Steam and Epic. It has been tested with the Epic
 version so far (English, French and German); where another version's art differs, that art
 is shown at the original resolution.
 
-**Do I need Fallout 2 CE first?** No. Dustlight is Fallout 2 CE with an HD renderer added, and
+</details>
+
+<details>
+<summary><b>Do I need Fallout 2 CE first?</b></summary>
+
+No. Dustlight is Fallout 2 CE with an HD renderer added, and
 the engine zip brings everything. If you already use CE, your settings in `fallout2.cfg` are
 kept, except the screen settings on the first start.
 
-**Does it work with other mods?** Mods that change scripts, maps or text work as they do with
+</details>
+
+<details>
+<summary><b>Does it work with other mods?</b></summary>
+
+Mods that change scripts, maps or text work as they do with
 CE. Art from a mod is shown as it is, at the original resolution, next to the HD art. The
 Restoration Project and Fallout Et Tu are tested; Fallout: Sonora and Fallout of Nevada
 aren't yet.
 
-**Mac, Linux, Steam Deck, phones?** Dustlight runs on Windows only (Direct3D 11). One player
+</details>
+
+<details>
+<summary><b>Mac, Linux, Steam Deck, phones?</b></summary>
+
+Dustlight runs on Windows only (Direct3D 11). One player
 runs it on Linux through Wine (see [Known issues](#bugs-and-known-issues)); the Steam Deck
 hasn't been tried. Fallout 2 CE itself runs on Mac, Linux, Android and iOS, but without
 Dustlight's art and lighting.
 
-**Will my PC run it?** With DirectX 11 graphics and 1 GB of video memory, onboard graphics
+</details>
+
+<details>
+<summary><b>Will my PC run it?</b></summary>
+
+With DirectX 11 graphics and 1 GB of video memory, onboard graphics
 included. If it feels slow, set `quality=medium` (or `low`) under `[hd_light]` in
 `fallout2.cfg`.
 
-**What did AI make?** Characters and creatures use no AI: they are the original pixels,
+</details>
+
+<details>
+<summary><b>What did AI make?</b></summary>
+
+Characters and creatures use no AI: they are the original pixels,
 enlarged. The world, items, talking heads, interface and fonts are upscaled by an AI model,
 and the world is mixed back with the original pixels. More under
 [AI and credits](#ai-and-credits).
 
-**Windows warns about the exe.** It isn't signed, so Windows may say it is from an unknown
+</details>
+
+<details>
+<summary><b>Windows warns about the exe.</b></summary>
+
+It isn't signed, so Windows may say it is from an unknown
 publisher. Each release lists the SHA-256 checksums of its files in `SHA256SUMS.txt`.
 
-**How do I remove it?** Delete `dustlight.exe` and the `hd` folder (and `ce.dat`, unless you
+</details>
+
+<details>
+<summary><b>How do I remove it?</b></summary>
+
+Delete `dustlight.exe` and the `hd` folder (and `ce.dat`, unless you
 use Fallout 2 CE). Your saves stay.
 
-**Where is the HD art in this repository?** It isn't here: the art packs are downloads on
+</details>
+
+<details>
+<summary><b>Where is the HD art in this repository?</b></summary>
+
+It isn't here: the art packs are downloads on
 Nexus Mods. This repository holds the engine's code and the pipeline that made the art.
+
+</details>
 
 ## Bugs and known issues
 
@@ -171,12 +273,6 @@ Nexus Mods. This repository holds the engine's code and the pipeline that made t
 Dustlight is an unofficial fan project, not affiliated with or endorsed by Bethesda
 Softworks, ZeniMax Media or Interplay. Fallout is a trademark of ZeniMax Media Inc.
 
-## Support Dustlight
-
-It's free and stays free. If you enjoy it, a ⭐ on this repository and an endorsement on
-[Nexus Mods](https://www.nexusmods.com/fallout2/mods/193) help other players find it. Bug reports
-help too.
-
 ## Built on Fallout 2 Community Edition
 
 Dustlight is [Fallout 2 Community Edition](https://github.com/fallout2-ce/fallout2-ce) (CE),
@@ -191,3 +287,17 @@ CE's own README, with CE's downloads and its instructions for Mac, Linux, Androi
 (CE without Dustlight's art), is on [CE's page](https://github.com/fallout2-ce/fallout2-ce#readme).
 For working on the engine, see [CONTRIBUTING.md](CONTRIBUTING.md) and
 [SFALL_COMPATIBILITY.md](SFALL_COMPATIBILITY.md).
+
+## Support Dustlight
+
+It's free and stays free. If you enjoy it, a ⭐ on this repository and an endorsement on
+[Nexus Mods](https://www.nexusmods.com/fallout2/mods/193) help other players find it. Bug reports
+help too.
+
+<p align="center"><a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/campfire.webp" width="1245" alt="The campfire in Arroyo at night. The fire is still burning. Your old save is waiting where you left it. Go and see it in a new light."></a></p>
+
+<p align="center">
+<a href="https://www.nexusmods.com/fallout2/mods/193"><img src="docs/media/key-fallout-2.webp" width="265" alt="Get it for Fallout 2 on Nexus Mods"></a>
+<a href="https://www.nexusmods.com/fallout/mods/38"><img src="docs/media/key-fallout-1.webp" width="265" alt="Get it for Fallout 1 on Nexus Mods"></a>
+<a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/key-website.webp" width="265" alt="Open the Dustlight website and play with the light"></a>
+</p>
