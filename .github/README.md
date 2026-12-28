@@ -1,15 +1,15 @@
 <p align="center"><a href="https://mrdushidush.github.io/dustlight/">
 <picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="docs/media/hero-still.webp">
-<source media="(max-width: 600px)" srcset="docs/media/hero-phone.webp">
-<img src="docs/media/hero.webp" width="1280" alt="The Dustlight website: New Reno at night switches from the original game to HD art, then to the new light, and the neon sign DUSTLIGHT comes on above a rusty console. The world map opens, and the same happens at the campfire in Arroyo.">
+<source media="(prefers-reduced-motion: reduce)" srcset="media/hero-still.webp">
+<source media="(max-width: 600px)" srcset="media/hero-phone.webp">
+<img src="media/hero.webp" width="1280" alt="The Dustlight website: New Reno at night switches from the original game to HD art, then to the new light, and the neon sign DUSTLIGHT comes on above a rusty console. The world map opens, and the same happens at the campfire in Arroyo.">
 </picture>
 </a></p>
 
 <p align="center">
-<a href="https://www.nexusmods.com/fallout2/mods/193"><img src="docs/media/key-fallout-2.webp" width="265" alt="Get it for Fallout 2 on Nexus Mods"></a>
-<a href="https://www.nexusmods.com/fallout/mods/38"><img src="docs/media/key-fallout-1.webp" width="265" alt="Get it for Fallout 1 on Nexus Mods"></a>
-<a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/key-website.webp" width="265" alt="Open the Dustlight website and play with the light"></a>
+<a href="https://www.nexusmods.com/fallout2/mods/193"><img src="media/key-fallout-2.webp" width="265" alt="Get it for Fallout 2 on Nexus Mods"></a>
+<a href="https://www.nexusmods.com/fallout/mods/38"><img src="media/key-fallout-1.webp" width="265" alt="Get it for Fallout 1 on Nexus Mods"></a>
+<a href="https://mrdushidush.github.io/dustlight/"><img src="media/key-website.webp" width="265" alt="Open the Dustlight website and play with the light"></a>
 </p>
 
 # Dustlight: Fallout 1 and 2 in HD
@@ -25,15 +25,15 @@ The same games, the same rules, and your old saves still load.
 ## See the difference
 
 <p align="center">
-<a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/wipe-gas-station.webp" width="405" alt="The old gas station near Navarro in Fallout 2. A bar of light slides across, with the original on its left and Dustlight on its right."></a>
-<a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/wipe-vault-city.webp" width="405" alt="Vault City in Fallout 2. A bar of light slides across, with the original on its left and Dustlight on its right."></a>
+<a href="https://mrdushidush.github.io/dustlight/"><img src="media/wipe-gas-station.webp" width="405" alt="The old gas station near Navarro in Fallout 2. A bar of light slides across, with the original on its left and Dustlight on its right."></a>
+<a href="https://mrdushidush.github.io/dustlight/"><img src="media/wipe-vault-city.webp" width="405" alt="Vault City in Fallout 2. A bar of light slides across, with the original on its left and Dustlight on its right."></a>
 </p>
 
 <p align="center"><i>You see a gas station. It is out of gas.<br>You see the Tap House. Vault City serves nothing stronger than rules.</i></p>
 
 <p align="center">
-<a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/wipe-enclave.webp" width="405" alt="The Enclave in Fallout 2. A bar of light slides across, with the original on its left and Dustlight on its right."></a>
-<a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/wipe-brotherhood.webp" width="405" alt="The Brotherhood of Steel in Fallout 1. A bar of light slides across, with the original on its left and Dustlight on its right."></a>
+<a href="https://mrdushidush.github.io/dustlight/"><img src="media/wipe-enclave.webp" width="405" alt="The Enclave in Fallout 2. A bar of light slides across, with the original on its left and Dustlight on its right."></a>
+<a href="https://mrdushidush.github.io/dustlight/"><img src="media/wipe-brotherhood.webp" width="405" alt="The Brotherhood of Steel in Fallout 1. A bar of light slides across, with the original on its left and Dustlight on its right."></a>
 </p>
 
 <p align="center"><i>You see the Enclave at work. They would prefer that you didn’t.<br>You see paladins in power armor. Be polite.</i></p>
@@ -45,26 +45,26 @@ In the game, **Ctrl+F8** switches between the HD and the original art, and **Ctr
 
 The original is on the left, Dustlight on the right. Click a picture to see it larger.
 
-| ![Arroyo at night](docs/media/compare-arroyo-night.jpg) **Arroyo, night** | ![New Reno at night](docs/media/compare-newreno-night.jpg) **New Reno, night** |
+| ![Arroyo at night](media/compare-arroyo-night.jpg) **Arroyo, night** | ![New Reno at night](media/compare-newreno-night.jpg) **New Reno, night** |
 |---|---|
-| ![A New Reno club at night](docs/media/compare-newreno-club-night.jpg) **New Reno club, night** | ![The Den at night](docs/media/compare-den-night.jpg) **The Den, night** |
-| ![Vault City by day](docs/media/compare-vaultcity-day.jpg) **Vault City, day** | ![Redding by day](docs/media/compare-redding-day.jpg) **Redding, day** |
-| ![NCR by day](docs/media/compare-ncr-day.jpg) **NCR, day** | ![Junktown's gate at night in Fallout 1](docs/media/compare-fo1-junktown-night.jpg) **Fallout 1: Junktown, night** |
+| ![A New Reno club at night](media/compare-newreno-club-night.jpg) **New Reno club, night** | ![The Den at night](media/compare-den-night.jpg) **The Den, night** |
+| ![Vault City by day](media/compare-vaultcity-day.jpg) **Vault City, day** | ![Redding by day](media/compare-redding-day.jpg) **Redding, day** |
+| ![NCR by day](media/compare-ncr-day.jpg) **NCR, day** | ![Junktown's gate at night in Fallout 1](media/compare-fo1-junktown-night.jpg) **Fallout 1: Junktown, night** |
 
 </details>
 
 ## One minute in the wasteland
 
 <p align="center">
-<a href="https://mrdushidush.github.io/dustlight/#film"><img src="docs/media/film-tv.webp" width="590" alt="An old television playing the Dustlight film: Arroyo at night, switched between the original game, HD art and the new light"></a>
-<a href="https://mrdushidush.github.io/dustlight/#film"><img src="docs/media/film-handheld.webp" width="200" alt="A rusty handheld playing the short version of the film"></a>
+<a href="https://mrdushidush.github.io/dustlight/#film"><img src="media/film-tv.webp" width="590" alt="An old television playing the Dustlight film: Arroyo at night, switched between the original game, HD art and the new light"></a>
+<a href="https://mrdushidush.github.io/dustlight/#film"><img src="media/film-handheld.webp" width="200" alt="A rusty handheld playing the short version of the film"></a>
 </p>
 
 <p align="center">Seven places, filmed in the game. <a href="https://mrdushidush.github.io/dustlight/#film"><b>Watch the whole film on the website</b></a>.</p>
 
 ## What changes, and what doesn't
 
-<p align="center"><img src="docs/media/character-sheet.webp" width="810" alt="A green terminal lists: world and items 2x to 4x, people and creatures original pixels, talking heads HD, colored light new, soft shadows new, rules and story unchanged, your saves still load, price free. A paper card next to it explains each line in turn."></p>
+<p align="center"><img src="media/character-sheet.webp" width="810" alt="A green terminal lists: world and items 2x to 4x, people and creatures original pixels, talking heads HD, colored light new, soft shadows new, rules and story unchanged, your saves still load, price free. A paper card next to it explains each line in turn."></p>
 
 - **HD art:** floors, walls, scenery, items, every critter and animation, talking heads, the
   interface and the fonts are drawn at 2, 3 or 4 times their original size.
@@ -78,7 +78,7 @@ It is a **modified version** of Fallout 2 Community Edition (see [NOTICE.md](htt
 runs on Windows with Direct3D 11. This repository holds no game data and no HD art; to play,
 you need your own copy of Fallout 2 (and of Fallout 1 too, for Fallout 1).
 
-<p align="center"><img src="docs/media/survival-guide.webp" width="810" alt="Survival guide: getting it running. Four steps, and none of them involve radscorpions."></p>
+<p align="center"><img src="media/survival-guide.webp" width="810" alt="Survival guide: getting it running. Four steps, and none of them involve radscorpions."></p>
 
 ## Install for Fallout 2
 
@@ -137,7 +137,7 @@ Rules, story and saves are Et Tu's. Tested with Et Tu 2.0.3911.
 
 ## Questions
 
-<p align="center"><img src="docs/media/elder.webp" width="640" alt="The Elder of Arroyo, talking: You have come far, Chosen One, and you carry questions. Ask."></p>
+<p align="center"><img src="media/elder.webp" width="640" alt="The Elder of Arroyo, talking: You have come far, Chosen One, and you carry questions. Ask."></p>
 
 <details>
 <summary><b>Is it free?</b></summary>
@@ -258,7 +258,7 @@ Nexus Mods. This repository holds the engine's code and the pipeline that made t
   built this way). Changes to CE's own files are kept to thin hooks.
 - **Build:** `cmake --preset windows-x64`, then
   `cmake --build out/build/windows-x64 --config RelWithDebInfo`.
-- **License:** the Sustainable Use License v1.0, as for CE ([LICENSE.md](LICENSE.md)): free and
+- **License:** the Sustainable Use License v1.0, as for CE ([LICENSE.md](../LICENSE.md)): free and
   non-commercial.
 
 ## AI and credits
@@ -297,10 +297,10 @@ It's free and stays free. If you enjoy it, a ⭐ on this repository and an endor
 [Nexus Mods](https://www.nexusmods.com/fallout2/mods/193) help other players find it. Bug reports
 help too.
 
-<p align="center"><a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/campfire.webp" width="1245" alt="The campfire in Arroyo at night. The fire is still burning. Your old save is waiting where you left it. Go and see it in a new light."></a></p>
+<p align="center"><a href="https://mrdushidush.github.io/dustlight/"><img src="media/campfire.webp" width="1245" alt="The campfire in Arroyo at night. The fire is still burning. Your old save is waiting where you left it. Go and see it in a new light."></a></p>
 
 <p align="center">
-<a href="https://www.nexusmods.com/fallout2/mods/193"><img src="docs/media/key-fallout-2.webp" width="265" alt="Get it for Fallout 2 on Nexus Mods"></a>
-<a href="https://www.nexusmods.com/fallout/mods/38"><img src="docs/media/key-fallout-1.webp" width="265" alt="Get it for Fallout 1 on Nexus Mods"></a>
-<a href="https://mrdushidush.github.io/dustlight/"><img src="docs/media/key-website.webp" width="265" alt="Open the Dustlight website and play with the light"></a>
+<a href="https://www.nexusmods.com/fallout2/mods/193"><img src="media/key-fallout-2.webp" width="265" alt="Get it for Fallout 2 on Nexus Mods"></a>
+<a href="https://www.nexusmods.com/fallout/mods/38"><img src="media/key-fallout-1.webp" width="265" alt="Get it for Fallout 1 on Nexus Mods"></a>
+<a href="https://mrdushidush.github.io/dustlight/"><img src="media/key-website.webp" width="265" alt="Open the Dustlight website and play with the light"></a>
 </p>
