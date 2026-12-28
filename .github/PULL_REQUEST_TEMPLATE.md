@@ -1,3 +1,5 @@
+<!--- Please choose the branch `main` as the base: `home` holds only the front page. --->
+
 ### Description
 
 <!--- Clearly describe the changes introduced by this PR. What was fixed, added, or updated? --->

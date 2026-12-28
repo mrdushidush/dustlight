@@ -18,7 +18,7 @@
 Fallout 2, and of Fallout 1 through Fallout Et Tu, in HD, lit by its own fires, lamps and neon.
 The same games, the same rules, and your old saves still load.
 
-**[Download the engine](https://github.com/mrdushidush/dustlight/releases)** · [Install](#install-for-fallout-2) · [Questions](#questions) · [Known issues](#bugs-and-known-issues) · [Report a bug](https://github.com/mrdushidush/dustlight/issues/new?template=bug_report.yml) · [For developers](#for-developers)
+**[Download the engine](https://github.com/mrdushidush/dustlight/releases)** · [Install](#install-for-fallout-2) · [Questions](#questions) · [Known issues](#bugs-and-known-issues) · [Report a bug](https://github.com/mrdushidush/dustlight/issues/new?template=bug_report.yml) · [Source code](https://github.com/mrdushidush/dustlight/tree/main)
 
 ⭐ **Like what you see? Star this repository** (the button at the top right). It's free, and it helps other Fallout players find Dustlight.
 
@@ -74,7 +74,7 @@ The original is on the left, Dustlight on the right. Click a picture to see it l
 - **How the art was made:** characters and creatures are the original pixels, enlarged; the
   rest is upscaled by an AI model (see [AI and credits](#ai-and-credits)).
 
-It is a **modified version** of Fallout 2 Community Edition (see [NOTICE.md](NOTICE.md)) and
+It is a **modified version** of Fallout 2 Community Edition (see [NOTICE.md](https://github.com/mrdushidush/dustlight/blob/main/NOTICE.md)) and
 runs on Windows with Direct3D 11. This repository holds no game data and no HD art; to play,
 you need your own copy of Fallout 2 (and of Fallout 1 too, for Fallout 1).
 
@@ -112,7 +112,7 @@ On its first start, Dustlight switches to borderless fullscreen at your desktop 
 with the zoom that matches your art pack. **Ctrl+F8** switches between the HD and the
 original art, **Ctrl+F7** between the new and the original light, at any time. Settings are
 in `fallout2.cfg`; the README inside the download lists them (its template, with blanks like
-`{exe}` filled at release time, is [docs/player/README.md](docs/player/README.md#settings)).
+`{exe}` filled at release time, is [docs/player/README.md](https://github.com/mrdushidush/dustlight/blob/main/docs/player/README.md#settings)).
 
 **Updating:** extract the new engine zip into the same folder and let it replace the files.
 Your art pack, settings and saves stay; the release notes say when a new art pack is needed.
@@ -243,13 +243,16 @@ Nexus Mods. This repository holds the engine's code and the pipeline that made t
   not to Fallout 2 CE or the Et Tu team, and attach the `debug.log` from your game folder.
 - **Tested with:** Fallout 2, the Restoration Project, and Fallout 1 through Fallout Et Tu
   2.0.3911 (the Epic versions, on one PC so far).
-- **Known issues:** the full list is in [docs/player/known_issues.md](docs/player/known_issues.md).
+- **Known issues:** the full list is in [docs/player/known_issues.md](https://github.com/mrdushidush/dustlight/blob/main/docs/player/known_issues.md).
   On Linux through Wine, engine 0.9.4 and older can show every letter of the HD text in its
   own color; 0.9.5 should fix it (not yet confirmed there), and `ui_text=0` under `[hd]` in
   `fallout2.cfg` avoids it.
 
 ## For developers
 
+- **Source code:** it's all on the branch [`main`](https://github.com/mrdushidush/dustlight/tree/main); this front page is a small
+  branch of its own. Get it with `git clone -b main https://github.com/mrdushidush/dustlight.git`, and please open pull
+  requests against `main`.
 - **What's new here:** `src/hd/` (the renderer, HD art store, lighting and HD interface),
   `tools/pipeline/` (the Python pipeline that makes the art), `docs/decisions/` (why it's
   built this way). Changes to CE's own files are kept to thin hooks.
@@ -285,8 +288,8 @@ changes before each engine release.
 
 CE's own README, with CE's downloads and its instructions for Mac, Linux, Android and iOS
 (CE without Dustlight's art), is on [CE's page](https://github.com/fallout2-ce/fallout2-ce#readme).
-For working on the engine, see [CONTRIBUTING.md](CONTRIBUTING.md) and
-[SFALL_COMPATIBILITY.md](SFALL_COMPATIBILITY.md).
+For working on the engine, see [CONTRIBUTING.md](https://github.com/mrdushidush/dustlight/blob/main/CONTRIBUTING.md) and
+[SFALL_COMPATIBILITY.md](https://github.com/mrdushidush/dustlight/blob/main/SFALL_COMPATIBILITY.md).
 
 ## Support Dustlight
 
